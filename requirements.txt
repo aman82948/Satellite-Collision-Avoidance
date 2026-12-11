@@ -1,0 +1,7 @@
+numpy
+pandas
+sgp4>=2.22
+scipy
+matplotlib
+cvxpy
+qiskit    # optional, only for the check in verify.py
